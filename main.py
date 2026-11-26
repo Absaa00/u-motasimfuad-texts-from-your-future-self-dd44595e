@@ -10,7 +10,7 @@ import os
 
 MESSAGE = (
     "It's you from 2040. The sourdough starter you named Gerald outlives "
-    "your gym membership, your houseplant, and one marriage. Feed Gerald. "
+    "your gym membership, houseplant, and one marriage. Feed Gerald. "
     "Of everything you start this year, he's the only one that sticks."
 )
 
