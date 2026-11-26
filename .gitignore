@@ -1,0 +1,16 @@
+# Byte-compiled Python leftovers from local runs
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local determinism-check outputs live outside the repo
+local-runs/
+
+# macOS and editor droppings
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# The grader writes entry.txt to its own /output at run time
+/output/
